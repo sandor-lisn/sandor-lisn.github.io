@@ -1,4 +1,390 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Christian Sandor</title><link>https://drsandor.net/</link><atom:link href="https://drsandor.net/index.xml" rel="self" type="application/rss+xml"/><description>Christian Sandor</description><generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 14 Dec 2026 17:45:00 +0000</lastBuildDate><image><url>https://drsandor.net/media/icon_hu287fcf417612116bcf0d00ac1ba165d7_82622_512x512_fill_lanczos_center_3.png</url><title>Christian Sandor</title><link>https://drsandor.net/</link></image><item><title>Demo Award at IEEE ISMAR 2026</title><link>https://drsandor.net/post/ismar-2026/</link><pubDate>Mon, 09 Nov 2026 17:45:00 +0000</pubDate><guid>https://drsandor.net/post/ismar-2026/</guid><description>&lt;p>At the International Symposium on Mixed and Augmented Reality (IEEE ISMAR) in Bari, Italy, I received Best Demo Award (Honorable Mention) for: &lt;em>Flow Matching for Augmented Reality Applications&lt;/em>.&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Christian Sandor</title><link>https://drsandor.net/</link><atom:link href="https://drsandor.net/index.xml" rel="self" type="application/rss+xml"/><description>Christian Sandor</description><generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 14 Dec 2026 17:45:00 +0000</lastBuildDate><image><url>https://drsandor.net/media/icon_hu287fcf417612116bcf0d00ac1ba165d7_82622_512x512_fill_lanczos_center_3.png</url><title>Christian Sandor</title><link>https://drsandor.net/</link></image><item><title>Attending ChinaVR 2026</title><link>https://drsandor.net/post/chinavr-2026/</link><pubDate>Mon, 14 Dec 2026 17:45:00 +0000</pubDate><guid>https://drsandor.net/post/chinavr-2026/</guid><description>&lt;p>After my &lt;a href="https://drsandor.net/post/icxr">fantastic experience&lt;/a> at last year&amp;rsquo;s edition, I was delighted to attend again this year. I am very grateful to my hosts for making this whole stay an unforgettable experience. My schedule was very packed:&lt;/p>
+&lt;ul>
+&lt;li>Full-day event at the Guangzhou campus of Hong Kong University of Science and Technology (Host: &lt;a href="https://hai-ning-liang.github.io" target="_blank" rel="noopener">Prof. Hai-Ning Liang&lt;/a>).&lt;/li>
+&lt;li>2 days at &lt;a href="https://icxr.net/2026/" target="_blank" rel="noopener">ICXR&lt;/a>, the rapidly growing international branch of ChinaVR&lt;/li>
+&lt;li>2 days at &lt;a href="https://ccf.org.cn/chinavr2026" target="_blank" rel="noopener">ChinaVR&lt;/a> (Host: &lt;a href="http://miaowang.me" target="_blank" rel="noopener">Prof. Miao Wang&lt;/a>)&lt;/li>
+&lt;/ul>
+&lt;p>The program at ChinaVR was also very full:&lt;/p>
+&lt;ul>
+&lt;li>8 keynotes by high-profile speakers&lt;/li>
+&lt;li>About 20 parallel forums&lt;/li>
+&lt;li>An industry exhibition&lt;/li>
+&lt;li>Several poster sessions&lt;/li>
+&lt;/ul>
+&lt;p>The overarching theme was &amp;ldquo;Bidirectional Empowerment of Virtual Reality and Artificial Intelligence&amp;rdquo;, a perfect match for our &lt;a href="https://ar-ai.org" target="_blank" rel="noopener">Team ARAI (Augmented Reality &amp;amp; AI)&lt;/a> at Université Paris-Saclay. It should be noted that in the Chinese definition of Virtual Reality, Augmented Reality is a subset of it (somewhat contradicting the classical &lt;a href="https://en.wikipedia.org/wiki/Reality%e2%80%93virtuality_continuum" target="_blank" rel="noopener">Milgram definitions&lt;/a>). Overall, I could see that China has a lot of fantastic research in this domain and is already applying it on an enormous scale domestically, particularly in combination with robots.&lt;/p>
+&lt;p>Due to space reasons, I will focus this report exclusively on some of my learnings from the 8 keynote talks, particularly the one by my new hero &lt;a href="https://www.yu-jingyi.com" target="_blank" rel="noopener">Jingyi Yu&lt;/a>.&lt;/p>
+&lt;p>The whole event was in Chinese, so it was extremely exhausting for me to follow talks. I gave it all I got by running an agent swarm during talks that would:&lt;/p>
+&lt;ul>
+&lt;li>Transcribe&lt;/li>
+&lt;li>Translate (including photos of slides that I took during the talks)&lt;/li>
+&lt;li>Look up background information about speakers&lt;/li>
+&lt;li>Additionally, I had an interactive shell where I would ask questions&lt;/li>
+&lt;/ul>
+&lt;p>I was surprised by how well I could follow talks like that. The language barrier may have been the main reason why I did not see any other foreigners at the event. It also seemed to me that I was also the only person simply wearing a t-shirt :-)&lt;/p>
+&lt;h3 id="keynotes-overview">Keynotes Overview&lt;/h3>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Name&lt;/th>
+&lt;th>Talk title&lt;/th>
+&lt;th>Affiliation&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;a href="https://shi-buaa-edu-cn.translate.goog/04767/en/index.htm?_x_tr_sl=zh-CN&amp;amp;_x_tr_tl=en&amp;amp;_x_tr_hl=en" target="_blank" rel="noopener">Zili Wang&lt;/a>&lt;/td>
+&lt;td>Opportunities and Challenges of Reliability Systems Engineering in the Intelligent Era&lt;/td>
+&lt;td>&lt;strong>Beihang University&lt;/strong>, School of Reliability and Systems Engineering — Professor; &lt;em>&lt;strong>Academician&lt;/strong>&lt;/em>, Chinese Academy of Engineering&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="https://english.seiee.sjtu.edu.cn/english/detail/842_816.htm" target="_blank" rel="noopener">Wenjun Zhang&lt;/a>&lt;/td>
+&lt;td>Virtual–Real Mutual Orientation: A World Narrative Engine for Highly Controllable Content Generation&lt;/td>
+&lt;td>&lt;strong>Shanghai Jiao Tong University&lt;/strong>, Institute of Image Communication and Information Processing — Chair Professor; &lt;em>&lt;strong>Academician&lt;/strong>&lt;/em>, Chinese Academy of Engineering&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="https://haifengwang.net/" target="_blank" rel="noopener">Haifeng Wang&lt;/a>&lt;/td>
+&lt;td>Native Omni-Modal Foundation Models&lt;/td>
+&lt;td>&lt;strong>Baidu&lt;/strong> — &lt;strong>CTO&lt;/strong>; Director, National Engineering Research Center for Deep Learning Technology and Application&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="https://www.grss-ieee.org/resources/news/in-focus-prof-shutao-li-honored-with-grss-david-landgrebe-award/" target="_blank" rel="noopener">Shutao Li&lt;/a>&lt;/td>
+&lt;td>Multimodal Image Fusion Perception&lt;/td>
+&lt;td>&lt;strong>Chang&amp;rsquo;an University&lt;/strong> — President; Hunan University, College of Electrical and Information Engineering — Professor; &lt;em>&lt;strong>Academician&lt;/strong>&lt;/em>, Chinese Academy of Sciences&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="https://hzii-buaa-edu-cn.translate.goog/info/1013/2286.htm?_x_tr_sl=zh-CN&amp;amp;_x_tr_tl=en&amp;amp;_x_tr_hl=en" target="_blank" rel="noopener">Bo Li&lt;/a>&lt;/td>
+&lt;td>Toward Intelligent Autonomy: Independent Innovation and Intelligent Perception Applications&lt;/td>
+&lt;td>&lt;strong>Beihang University&lt;/strong>, School of Computer Science and Engineering — Changjiang Distinguished Professor; Director, Beijing Key Laboratory of Digital Media&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="https://www.cs.tsinghua.edu.cn/csen/info/1306/4332.htm" target="_blank" rel="noopener">Yuanchun Shi&lt;/a>&lt;/td>
+&lt;td>SmartRing: A Node of Human–Machine Symbiosis&lt;/td>
+&lt;td>&lt;strong>Tsinghua University&lt;/strong>, Department of Computer Science and Technology — Professor; President, Qinghai University&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="https://www.yu-jingyi.com/" target="_blank" rel="noopener">Jingyi Yu&lt;/a>&lt;/td>
+&lt;td>The Before and After of Computer Vision&lt;/td>
+&lt;td>&lt;strong>ShanghaiTech University&lt;/strong> — Vice President; Inaugural Chair Professor, School of Information Science and Technology; Director, Virtual Reality and Visual Computing Center&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="https://vcc.tech/~huihuang/home" target="_blank" rel="noopener">Hui Huang&lt;/a>&lt;/td>
+&lt;td>Building the 3D World: Spatial Capture and Next Generation Urban Twins&lt;/td>
+&lt;td>&lt;strong>Shenzhen University&lt;/strong>, College of Computer Science and Software Engineering — Dean; Chair Professor; Founding Director, Visual Computing Research Center&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>What a program! 3 academicians (=highest academic title in China, see my previous &lt;a href="https://drsandor.net/post/icxr">post&lt;/a> from last year about this), the CTO of Baidu, alongside 4 outstanding Professors. It is noteworthy that it took me quite some detective work to get to the table above; several of these esteemed professors don&amp;rsquo;t care to have an English homepage.&lt;/p>
+&lt;h4 id="zili-wang">Zili Wang&lt;/h4>
+&lt;p>First up was Zili Wang, academician at the Chinese Academy of Engineering, who spoke about how Chinese industry currently optimizes processes with AI, XR, and robotics across the full life cycle. One of the main use cases he discussed were military aircraft. I found particularly interesting how several stages required human-robot collaboration; a recurring theme in several keynotes.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Wang Zili: title slide and a practice case on AI-empowered reliability systems engineering" srcset="
+/post/chinavr-2026/wang-zili-slide_hu5a1a7ddf15343004e91ee83fec3ef074_2996469_e37bbedef7889c7a99bbdbdc6844f47e.webp 400w,
+/post/chinavr-2026/wang-zili-slide_hu5a1a7ddf15343004e91ee83fec3ef074_2996469_271da30e2f2e78d43c0a132f65191d8b.webp 760w,
+/post/chinavr-2026/wang-zili-slide_hu5a1a7ddf15343004e91ee83fec3ef074_2996469_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/wang-zili-slide_hu5a1a7ddf15343004e91ee83fec3ef074_2996469_e37bbedef7889c7a99bbdbdc6844f47e.webp"
+width="760"
+height="570"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="The same slide annotated with the English key points" srcset="
+/post/chinavr-2026/wang-zili-slide-annotated_hu5c2c9e917342ec9b8020deb82cc53f42_503256_179a7af3b3a9436c2d15be0b23c87f6b.webp 400w,
+/post/chinavr-2026/wang-zili-slide-annotated_hu5c2c9e917342ec9b8020deb82cc53f42_503256_63ac0b26c07d1f8bc986fda8db8a68bc.webp 760w,
+/post/chinavr-2026/wang-zili-slide-annotated_hu5c2c9e917342ec9b8020deb82cc53f42_503256_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/wang-zili-slide-annotated_hu5c2c9e917342ec9b8020deb82cc53f42_503256_179a7af3b3a9436c2d15be0b23c87f6b.webp"
+width="747"
+height="760"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;h4 id="wenjun-zhang">Wenjun Zhang&lt;/h4>
+&lt;p>The next academician is considered to be one of the fathers of digital television broadcasting in China. The overall theme of his talk was: although generative models can produce striking videos, they are not controllable enough. His answer is an explicit world representation that constrains generation.&lt;/p>
+&lt;p>One interesting example that he showed was: how to enable viewers of a live basketball game to create bullet-time effects? The key to maximum fidelity is a 2-stage process: 1) reconstruct the 3D geometry of the scene from a handful of synchronised cameras (4–15; the demo used only 4) 2) use this geometry as a constraint for a video-generation model, which fills in the missing details. This leads to a measurably better peak signal-to-noise ratio: 22.6 dB vs. 18.0 dB for Ex4DGS, a dynamic Gaussian Splatting method that relies on reconstruction alone.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Generation constrained by world parameters" srcset="
+/post/chinavr-2026/wenjun-zhang-slide-1_hu3d5dcd96543e2ebf15133f2aa8d1ca21_322216_efdb05b1a90eac52471262fe5ae5c03c.webp 400w,
+/post/chinavr-2026/wenjun-zhang-slide-1_hu3d5dcd96543e2ebf15133f2aa8d1ca21_322216_7181281c308263f76ba01ad14068793d.webp 760w,
+/post/chinavr-2026/wenjun-zhang-slide-1_hu3d5dcd96543e2ebf15133f2aa8d1ca21_322216_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/wenjun-zhang-slide-1_hu3d5dcd96543e2ebf15133f2aa8d1ca21_322216_efdb05b1a90eac52471262fe5ae5c03c.webp"
+width="760"
+height="678"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;video autoplay loop muted playsinline controls width="100%">
+&lt;source src="wenjun-zhang-clip-1-crop.mp4" type="video/mp4">
+Your browser does not support the video tag.
+&lt;/video>
+&lt;p>In recent talks, I spoke about the trilemma of genAI: speed, control, quality =&amp;gt; you can&amp;rsquo;t have all 3 at the same time, pick 2! It was interesting for me to see how he dug much deeper into control part of the trilemma. He also showed some thought-provoking examples, such as an open-weight model (Minimax H3) with geometric constraints outperforming an estimated 10x-sized closed model (Seedance 2.5) that does not use them.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Three requirements for controllable generation" srcset="
+/post/chinavr-2026/wenjun-zhang-slide-2_hubc0298f5104d8123443a5852d1ba6c50_337087_b9dc7479fbbc0fef2665fd54ab5c9fbf.webp 400w,
+/post/chinavr-2026/wenjun-zhang-slide-2_hubc0298f5104d8123443a5852d1ba6c50_337087_68c469616e834522391809e7e0a6e1e1.webp 760w,
+/post/chinavr-2026/wenjun-zhang-slide-2_hubc0298f5104d8123443a5852d1ba6c50_337087_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/wenjun-zhang-slide-2_hubc0298f5104d8123443a5852d1ba6c50_337087_b9dc7479fbbc0fef2665fd54ab5c9fbf.webp"
+width="760"
+height="665"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;video autoplay loop muted playsinline controls width="100%">
+&lt;source src="wenjun-zhang-clip-2-crop.mp4" type="video/mp4">
+Your browser does not support the video tag.
+&lt;/video>
+&lt;h4 id="haifeng-wang">Haifeng Wang&lt;/h4>
+&lt;p>Baidu&amp;rsquo;s CTO&amp;rsquo;s talk was comparatively the least interesting one for me. He mainly spoke about the capabilities of Baidu&amp;rsquo;s models and a bit about how they were trained. To be honest, I did not learn too much in this talk. Below, one impression.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Haifeng Wang: the universality of AI technology, twelve application scenarios" srcset="
+/post/chinavr-2026/haifeng-wang-slide_huddae19cb780226c17557fecc7ac59ec9_367053_c54c104f0ac6b73c5bc44fa190f12c72.webp 400w,
+/post/chinavr-2026/haifeng-wang-slide_huddae19cb780226c17557fecc7ac59ec9_367053_715f31c32080c8a11362bcbc8fad9050.webp 760w,
+/post/chinavr-2026/haifeng-wang-slide_huddae19cb780226c17557fecc7ac59ec9_367053_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/haifeng-wang-slide_huddae19cb780226c17557fecc7ac59ec9_367053_c54c104f0ac6b73c5bc44fa190f12c72.webp"
+width="760"
+height="757"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;h4 id="shutao-li">Shutao Li&lt;/h4>
+&lt;p>This academician&amp;rsquo;s talk had very cool slides! He started with a nice introduction why computer vision should be multi-modal:&lt;/p>
+&lt;ol>
+&lt;li>Human perception is inherently multi-modal.&lt;/li>
+&lt;li>Animal perception is even wider: everyone&amp;rsquo;s favorite example, the &lt;a href="https://en.wikipedia.org/wiki/Mantis_shrimp" target="_blank" rel="noopener">Mantis Shrimp&lt;/a>, whose visual perception exploits visible light, linear polarisation, ultraviolet, and circular polarisation. It can also dynamically adjust the pupils in his eyes to have up to 5 at the same time!&lt;/li>
+&lt;li>He also quoted every sensor-fusion researcher&amp;rsquo;s favorite parable: &lt;a href="https://en.wikipedia.org/wiki/Blind_men_and_an_elephant" target="_blank" rel="noopener">The blind men and the elephant&lt;/a>.&lt;/li>
+&lt;/ol>
+&lt;p>A recurring theme on many of these talks was a clear attribution of where the research ideas came from. A lot of credit was given to western researchers, sometimes going back as far as Descartes and Aristotle! Overall, I felt that Chinese researchers are much more aware of the western research than vice versa.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Shutao Li: the five senses and the brain - information fusion as the way humans perceive the world" srcset="
+/post/chinavr-2026/shutao-li-slide-1_hu297f1d7dabbd4b0d705ac6f82697c4e7_327141_199221106d7c78d05d1ff47555db93be.webp 400w,
+/post/chinavr-2026/shutao-li-slide-1_hu297f1d7dabbd4b0d705ac6f82697c4e7_327141_f771065e98a057fa6d93ee79fa3caa06.webp 760w,
+/post/chinavr-2026/shutao-li-slide-1_hu297f1d7dabbd4b0d705ac6f82697c4e7_327141_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/shutao-li-slide-1_hu297f1d7dabbd4b0d705ac6f82697c4e7_327141_199221106d7c78d05d1ff47555db93be.webp"
+width="760"
+height="603"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Shutao Li: the mantis shrimp sees with many types of optical information" srcset="
+/post/chinavr-2026/shutao-li-slide-2_hu2d5441975ab789a922f1bbdf8ff8adb6_364860_1594958a6f17c44059f92917abe4a3ad.webp 400w,
+/post/chinavr-2026/shutao-li-slide-2_hu2d5441975ab789a922f1bbdf8ff8adb6_364860_996811d4aafee837bf61e569b888c7a2.webp 760w,
+/post/chinavr-2026/shutao-li-slide-2_hu2d5441975ab789a922f1bbdf8ff8adb6_364860_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/shutao-li-slide-2_hu2d5441975ab789a922f1bbdf8ff8adb6_364860_1594958a6f17c44059f92917abe4a3ad.webp"
+width="760"
+height="590"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Shutao Li: a single modality is like the blind men and the elephant" srcset="
+/post/chinavr-2026/shutao-li-slide-3_huf4e988871a31f2c848ee8a74f361b312_387351_f763dc3e4f376fc36f7a61889aaa3d39.webp 400w,
+/post/chinavr-2026/shutao-li-slide-3_huf4e988871a31f2c848ee8a74f361b312_387351_243b8c31fd5484d277f74f172c90abd0.webp 760w,
+/post/chinavr-2026/shutao-li-slide-3_huf4e988871a31f2c848ee8a74f361b312_387351_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/shutao-li-slide-3_huf4e988871a31f2c848ee8a74f361b312_387351_f763dc3e4f376fc36f7a61889aaa3d39.webp"
+width="760"
+height="634"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>After the high level introduction, he presented interesting use cases for multimodal and multispectral fusion. Below an overview slide:&lt;/p>
+&lt;figure>
+&lt;video autoplay loop muted playsinline controls width="100%">
+&lt;source src="shutao-li-clip.mp4" type="video/mp4">
+Your browser does not support the video tag.
+&lt;/video>
+&lt;figcaption>Why this matters: slide 15 of 64 shows urgent demand in key national strategic fields — industrial manufacturing, resource surveying, environmental monitoring, smart agriculture, precision medicine and smart home. Along the bottom runs a timeline of national remote-sensing programmes: NASA's EO programme (1980), China's high-resolution Earth observation programme (2010), ESA's Copernicus (2012), Russia's Resurs (2013), and the Chinese Academy of Sciences' long-term space science plan (2024). His closing line: a high-tech frontier where the countries of the world compete.&lt;/figcaption>
+&lt;/figure>
+&lt;h4 id="bo-li">Bo Li&lt;/h4>
+&lt;p>Prof. Li&amp;rsquo;s talk was structured in 3 chapters:&lt;/p>
+&lt;ol>
+&lt;li>AI&amp;rsquo;s rapid rise and where it fails in the real world&lt;/li>
+&lt;li>Two hard problems: commonsense reasoning and uncertainty reasoning&lt;/li>
+&lt;li>His own work on multimodal image intelligent fusion recognition&lt;/li>
+&lt;/ol>
+&lt;p>As I mentioned earlier, it was interesting to see how accurately credits for the key AI developments were given throughout (Prof. Schmidhuber will most certainly &lt;a href="https://en.wikipedia.org/wiki/J%c3%bcrgen_Schmidhuber#Credit_disputes" target="_blank" rel="noopener">disagree&lt;/a> though, hehe):
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Bo Li: AI is developing fast - milestones 2017 to 2025 and the 2024 Nobel Prizes" srcset="
+/post/chinavr-2026/bo-li-slide-1_hu5fd122b65eeaca0c4b1009d12c9ee2b3_401362_dead19100d3577ffab3c9d39428e06d3.webp 400w,
+/post/chinavr-2026/bo-li-slide-1_hu5fd122b65eeaca0c4b1009d12c9ee2b3_401362_adeb7962e718bb3b548cc265b9122c89.webp 760w,
+/post/chinavr-2026/bo-li-slide-1_hu5fd122b65eeaca0c4b1009d12c9ee2b3_401362_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/bo-li-slide-1_hu5fd122b65eeaca0c4b1009d12c9ee2b3_401362_dead19100d3577ffab3c9d39428e06d3.webp"
+width="760"
+height="642"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>An interesting example was how apples are currently picked: human + robot, instead of only robots, caused by the first hard problem: commonsense reasoning &amp;hellip;
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Bo Li: the challenge of AI - commonsense reasoning, with apple-picking robot photos" srcset="
+/post/chinavr-2026/bo-li-slide_hub8fd754edcfb4932eb43887e5259ab12_504828_37a12aecd471677e2f2ba51c6effaeb7.webp 400w,
+/post/chinavr-2026/bo-li-slide_hub8fd754edcfb4932eb43887e5259ab12_504828_a20f6d497c25e91147308ba623889e48.webp 760w,
+/post/chinavr-2026/bo-li-slide_hub8fd754edcfb4932eb43887e5259ab12_504828_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/bo-li-slide_hub8fd754edcfb4932eb43887e5259ab12_504828_37a12aecd471677e2f2ba51c6effaeb7.webp"
+width="757"
+height="760"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>&amp;hellip; but also by the second hard problem: uncertainty reasoning.
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Bo Li: the challenge of AI - uncertainty reasoning" srcset="
+/post/chinavr-2026/bo-li-slide-3_hu3d47e8908196f1273bfe3d4ffb05a803_377064_4643a30be5edd997a514488e45c7b320.webp 400w,
+/post/chinavr-2026/bo-li-slide-3_hu3d47e8908196f1273bfe3d4ffb05a803_377064_0c3c86e5acde0dff7fb88e41e0200029.webp 760w,
+/post/chinavr-2026/bo-li-slide-3_hu3d47e8908196f1273bfe3d4ffb05a803_377064_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/bo-li-slide-3_hu3d47e8908196f1273bfe3d4ffb05a803_377064_4643a30be5edd997a514488e45c7b320.webp"
+width="760"
+height="706"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;h4 id="yuanchun-shi">Yuanchun Shi&lt;/h4>
+&lt;p>Next up was Prof. Shi, the first woman to present a keynote. Amazingly, she spent the last 10 years of her research on 1 device: a ring to improve finger tracking and gesture recognition, particularly in conjunction with AR glasses.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Yuanchun Shi: ring interaction from touch sensing to spatial collaboration, 2019 to 2026" srcset="
+/post/chinavr-2026/shi-yanchun-slide_huc6dab2612f7b2521026f76ea36f91230_441845_462efc2efc26ffffe50b1f9f606004c8.webp 400w,
+/post/chinavr-2026/shi-yanchun-slide_huc6dab2612f7b2521026f76ea36f91230_441845_fadfec93f86ea637cbdf3e08f7eeb2eb.webp 760w,
+/post/chinavr-2026/shi-yanchun-slide_huc6dab2612f7b2521026f76ea36f91230_441845_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/shi-yanchun-slide_huc6dab2612f7b2521026f76ea36f91230_441845_462efc2efc26ffffe50b1f9f606004c8.webp"
+width="760"
+height="759"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>I found the consistency and depth of her research very impressive. I could clearly see that the end result is not a toy, but something that can add actual value to products.&lt;/p>
+&lt;p>On the other hand, I felt like this research angle was more useful 10 years ago than today. At that time, it was completely mind-boggling for me how humans could have sent someone to the moon in 1969, but robust hand-tracking was still an unsolved problem. Nowadays, I feel like deep learning systems can solve it without the need for an additional device. However, this comes at the cost of higher power consumption, so there may be a point after all.&lt;/p>
+&lt;h4 id="hui-huang">Hui Huang&lt;/h4>
+&lt;p>The final keynote was Prof. Huang. Similar to Prof. Shi, she presented a very focused research agenda that she has been following over the last decade: drones for 3D reconstruction of large-scale urban environments.&lt;/p>
+&lt;p>She started her talk by showing a movie of her ultimate vision: Autonomous drones in urban environments that are linked with the environment (e.g. self-driving cars on the streets):&lt;/p>
+&lt;video autoplay loop muted playsinline controls width="100%">
+&lt;source src="hui-huang-clip-1.mp4" type="video/mp4">
+Your browser does not support the video tag.
+&lt;/video>
+&lt;p>She showed several clear industrial use cases, such as continuous mapping of building sites as well as error detection:&lt;/p>
+&lt;video autoplay loop muted playsinline controls width="100%">
+&lt;source src="hui-huang-clip-2.mp4" type="video/mp4">
+Your browser does not support the video tag.
+&lt;/video>
+&lt;h4 id="jingyi-yu">Jingyi Yu&lt;/h4>
+&lt;p>I saved my favorite, Prof. Yu&amp;rsquo;s talk, for the end of this post. One of the key factors was probably that it aligned best with my current research interests. I also really liked the philosophical angles he took. It also probably helped that most slides were in English :-)&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Jingyi Yu: The Before and After of Computer Vision, title slide" srcset="
+/post/chinavr-2026/jy-slide-1_hud697b31ed35423a6d04f63d6b6bcb78c_169776_4dae020a6687295964013e03d7b771d9.webp 400w,
+/post/chinavr-2026/jy-slide-1_hud697b31ed35423a6d04f63d6b6bcb78c_169776_b46f4dfb7d9b43c55b49196e509bf7eb.webp 760w,
+/post/chinavr-2026/jy-slide-1_hud697b31ed35423a6d04f63d6b6bcb78c_169776_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/jy-slide-1_hud697b31ed35423a6d04f63d6b6bcb78c_169776_4dae020a6687295964013e03d7b771d9.webp"
+width="760"
+height="388"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>He opened his presentation by discussing the gist of a dialogue he recently had with another researcher with similar research interests, both being fans of the outstanding novel &lt;a href="https://en.wikipedia.org/wiki/The_Three-Body_Problem_%28novel%29" target="_blank" rel="noopener">The Three-Body Problem&lt;/a>:&lt;/p>
+&lt;figure>
+&lt;img src="jy-slide-2.jpg" alt="Jingyi Yu: A Recent Chat with TP (3DV Expert and 三体 Fan)">
+&lt;figcaption>Translation of the slide: &lt;b>A Recent Chat with TP (3DV Expert and Three-Body Fan)&lt;/b> — JY: How do you see the future of 3D Vision? · TP: Opinion splits into two camps, the “Adventists” and the “Redemptionists”. · YJ: Then are you a “Survivor”? · TP: TX and I are both “Accelerated Adventists” — there is no beating them!&lt;/figcaption>
+&lt;/figure>
+&lt;p>If you haven&amp;rsquo;t read it yet, here is some required background information. In the novel, humanity learns that a superior alien civilization is on its way, and the people who secretly side with the aliens split into factions:&lt;/p>
+&lt;ul>
+&lt;li>Adventists: Want the aliens to come and take over. Read &amp;ldquo;aliens&amp;rdquo; as &amp;ldquo;large AI models&amp;rdquo; and you have one camp of 3D vision researchers.&lt;/li>
+&lt;li>Redemptionists: Worship the aliens and want to help them solve their problems, without handing them the Earth.&lt;/li>
+&lt;li>Survivors: Accept that the invasion cannot be stopped and simply want to make it through by serving the new masters. Hence Prof. Yu&amp;rsquo;s teasing question.&lt;/li>
+&lt;li>Accelerated Adventists: Not in the novel; this is TP&amp;rsquo;s own coinage. If there is no beating the new overlords, you might as well help them arrive faster.&lt;/li>
+&lt;/ul>
+&lt;p>What a start! Counting myself as being somewhere between Adventist and Accelerated Adventist, I was very curious to hear what comes next.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Jingyi Yu: Computer Vision — From Reductionism to Holism" srcset="
+/post/chinavr-2026/jy-slide-3_huc2515b3bfb55274760ee3b2fb07ba150_207147_1c0d6566c4eefa3a07eab3b00e0a5b13.webp 400w,
+/post/chinavr-2026/jy-slide-3_huc2515b3bfb55274760ee3b2fb07ba150_207147_e5fc0f2273a7b1b09e5b9f3092b849e0.webp 760w,
+/post/chinavr-2026/jy-slide-3_huc2515b3bfb55274760ee3b2fb07ba150_207147_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/jy-slide-3_huc2515b3bfb55274760ee3b2fb07ba150_207147_1c0d6566c4eefa3a07eab3b00e0a5b13.webp"
+width="760"
+height="434"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>Wow, quite a jump: René Descartes and Aristotle. He picked these as symbols for traditional Computer Vision (Reductionism = Descartes) vs. what we have now: Holism (= Aristotle), enabled through Deep Learning. He then followed with a concrete example to illustrate this shift. The classical algorithm for reconstructing geometry from photos is &lt;a href="https://en.wikipedia.org/wiki/Structure_from_motion" target="_blank" rel="noopener">Structure from Motion&lt;/a>.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Jingyi Yu: Problems with the Classic Pipeline — NP-hard, combinatorial vs. differentiable, extremely long processing time, sparse (poor quality)" srcset="
+/post/chinavr-2026/jy-slide-4_hu90a7dfe68a70f4106579df6af748c290_237042_e35df621dc31646e0d834ecdd1e0266d.webp 400w,
+/post/chinavr-2026/jy-slide-4_hu90a7dfe68a70f4106579df6af748c290_237042_ae59328a0a2f2e9711c76d13277b5b25.webp 760w,
+/post/chinavr-2026/jy-slide-4_hu90a7dfe68a70f4106579df6af748c290_237042_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/jy-slide-4_hu90a7dfe68a70f4106579df6af748c290_237042_e35df621dc31646e0d834ecdd1e0266d.webp"
+width="760"
+height="434"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>It is a complex algorithm that relies on hand-crafted features that are detected and correlated to recover a 3D geometry. Nowadays, we can simply train a transformer on an enormous amount of data and it will do the same thing, as well as a bunch of other things that Structure from Motion can&amp;rsquo;t do. (If you want to learn more about VGGT, I can highly recommend &lt;a href="https://www.youtube.com/watch?v=HyXHEWl99tU" target="_blank" rel="noopener">Christian Rupprecht&amp;rsquo;s talk about it&lt;/a>).&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Jingyi Yu: VGGT — From images to 3D understanding (CVPR 2025)" srcset="
+/post/chinavr-2026/jy-slide-5_hu6fcd2d1bfb73d219d7a48b1ddf753d9e_187838_bfb59446103ff7f0ac0c57f23f88a1ad.webp 400w,
+/post/chinavr-2026/jy-slide-5_hu6fcd2d1bfb73d219d7a48b1ddf753d9e_187838_0f0b1a32ada28176e95ced1ba9e726b1.webp 760w,
+/post/chinavr-2026/jy-slide-5_hu6fcd2d1bfb73d219d7a48b1ddf753d9e_187838_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/chinavr-2026/jy-slide-5_hu6fcd2d1bfb73d219d7a48b1ddf753d9e_187838_bfb59446103ff7f0ac0c57f23f88a1ad.webp"
+width="760"
+height="422"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>He then proceeded to show a lot of examples of works of his own group, following this philosophy.&lt;/p>
+&lt;ul>
+&lt;li>Generation of 3D models
+&lt;video autoplay loop muted playsinline controls width="100%">
+&lt;source src="jy-3dgen.mp4" type="video/mp4">
+Your browser does not support the video tag.
+&lt;/li>
+&lt;/ul>
+&lt;/video>
+&lt;ul>
+&lt;li>Generation of human avatars
+&lt;video autoplay loop muted playsinline controls width="100%">
+&lt;source src="jy-humangen.mp4" type="video/mp4">
+Your browser does not support the video tag.
+&lt;/li>
+&lt;/ul>
+&lt;/video>
+&lt;ul>
+&lt;li>Agentic creation of complex 3D models with many internal parts
+&lt;video autoplay loop muted playsinline controls width="100%">
+&lt;source src="jy-agentgen.mp4" type="video/mp4">
+Your browser does not support the video tag.
+&lt;/li>
+&lt;/ul>
+&lt;/video>
+&lt;p>All of these algorithms are being actively commercialized right now; another theme in this conference. The research I saw felt very closely connected to industrial applications. He also showed more research-oriented work, such as their benchmark dataset to evaluate action-conditioned world models; an essential component for the upcoming robotic revolution.&lt;/p>
+&lt;video autoplay loop muted playsinline controls width="100%">
+&lt;source src="jy-robotbench-merged.mp4" type="video/mp4">
+Your browser does not support the video tag.
+&lt;/video>
+&lt;p>To conclude: I had an absolute blast at this event. I am very much looking forward to attending again next year!&lt;/p></description></item><item><title>Demo Award at IEEE ISMAR 2026</title><link>https://drsandor.net/post/ismar-2026/</link><pubDate>Mon, 09 Nov 2026 17:45:00 +0000</pubDate><guid>https://drsandor.net/post/ismar-2026/</guid><description>&lt;p>At the International Symposium on Mixed and Augmented Reality (IEEE ISMAR) in Bari, Italy, I received Best Demo Award (Honorable Mention) for: &lt;em>Flow Matching for Augmented Reality Applications&lt;/em>.&lt;/p>
 &lt;p>In this post, I first highlight the demo&amp;rsquo;s capabilities and limitations. Second, I explain how I made it; I trust that this will be useful for other practitioners!&lt;/p>
 &lt;h2 id="1-the-effect">1. The Effect&lt;/h2>
 &lt;p>A lot of researchers in the AR and VR communities are investigate rendering with &lt;a href="https://en.wikipedia.org/wiki/Gaussian_splatting" target="_blank" rel="noopener">Gaussian Splatting&lt;/a> and &lt;a href="https://en.wikipedia.org/wiki/Neural_radiance_field" target="_blank" rel="noopener">Neural Radiance Fields&lt;/a>. I believe that these techniques are fine for VR and pure computer graphics, but are completely wrong for AR. This was one of the main motivations for the demo: show that Diffusion Models are a feasible alternative that deserve careful consideration.&lt;/p>
