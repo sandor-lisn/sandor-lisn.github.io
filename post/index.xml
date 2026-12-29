@@ -1,4 +1,75 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Blog | Christian Sandor</title><link>https://drsandor.net/post/</link><atom:link href="https://drsandor.net/post/index.xml" rel="self" type="application/rss+xml"/><description>Blog</description><generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 14 Dec 2026 17:45:00 +0000</lastBuildDate><image><url>https://drsandor.net/media/icon_hu287fcf417612116bcf0d00ac1ba165d7_82622_512x512_fill_lanczos_center_3.png</url><title>Blog</title><link>https://drsandor.net/post/</link></image><item><title>Attending ChinaVR 2026</title><link>https://drsandor.net/post/chinavr-2026/</link><pubDate>Mon, 14 Dec 2026 17:45:00 +0000</pubDate><guid>https://drsandor.net/post/chinavr-2026/</guid><description>&lt;p>After my &lt;a href="https://drsandor.net/post/icxr">fantastic experience&lt;/a> at last year&amp;rsquo;s edition, I was delighted to attend again this year. I am very grateful to my hosts for making this whole stay an unforgettable experience. My schedule was very packed:&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Blog | Christian Sandor</title><link>https://drsandor.net/post/</link><atom:link href="https://drsandor.net/post/index.xml" rel="self" type="application/rss+xml"/><description>Blog</description><generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate><image><url>https://drsandor.net/media/icon_hu287fcf417612116bcf0d00ac1ba165d7_82622_512x512_fill_lanczos_center_3.png</url><title>Blog</title><link>https://drsandor.net/post/</link></image><item><title>Hotel Lobby: How Kate and I Became Rappers over Christmas</title><link>https://drsandor.net/post/hotel-lobby/</link><pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate><guid>https://drsandor.net/post/hotel-lobby/</guid><description>&lt;p>&lt;strong>Note: this page was written 100% by an AI agent (&lt;a href="https://pi.dev" target="_blank" rel="noopener">Pi&lt;/a>), based on the working notes of the project. I gave feedback and approved the result.&lt;/strong>&lt;/p>
+&lt;p>My daughter Kate and I made a rap video over Christmas: neither of us ever stood in front of the camera. &amp;ldquo;Hotel Lobby&amp;rdquo; by Quavo and Takeoff, &lt;a href="https://www.youtube.com/watch?v=x9yop0nYR9g" target="_blank" rel="noopener">filmed by COLORS&lt;/a>, is one of my favorite live performances. This is our homage to it: every gesture comes from the original, but the two people on stage are now Kate and me.&lt;/p>
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+&lt;iframe src="https://www.youtube.com/embed/eQaGI0T3HXM" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video">&lt;/iframe>
+&lt;/div>
+&lt;p>In this post, I explain how I made it. To be upfront with my conclusion: my complicated first version lost against a much simpler one!&lt;/p>
+&lt;h2 id="1-the-first-version-seven-layers">1. The First Version: Seven Layers&lt;/h2>
+&lt;p>The basic ingredient is &lt;a href="https://huggingface.co/MiniMaxAI/MiniMax-H3" target="_blank" rel="noopener">MiniMax H3&lt;/a>, an open-weight video model. I give it the original footage, together with reference pictures of Kate and me in the outfits, and it renders the shot again with us in it. To create these pictures, I trained a small add-on model (LoRA) for each of our faces.&lt;/p>
+&lt;p>The first results were promising, but not good enough: the faces were not quite ours, and fast hands were smeared. So, I did what many engineers would do: I repaired every problem separately. In the end, each shot was a stack of seven layers:&lt;/p>
+&lt;ol>
+&lt;li>The base render from H3&lt;/li>
+&lt;li>Our heads, rendered again in high resolution&lt;/li>
+&lt;li>A sharpened detail layer&lt;/li>
+&lt;li>A second render of the whole shot, only to get better hands&lt;/li>
+&lt;li>The hands from that render, warped onto the base&lt;/li>
+&lt;li>Corrections for the wall and for skin colors&lt;/li>
+&lt;li>The final join&lt;/li>
+&lt;/ol>
+&lt;p>Most of these layers were combined with masks, and wherever two layers disagreed, you could see it: halos, jumping hands, flickering hairlines. There was a huge number of these small errors. Fixing them one by one would have been hopeless.&lt;/p>
+&lt;figure id="figure-the-same-moment-in-both-versions-with-enlarged-details-below-first-version-a-red-glow-around-the-jeans-and-a-red-strip-where-the-wall-meets-the-floor-1-and-a-glow-around-my-legs-2-both-are-gone-in-the-final-version">
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="The same moment in both versions, with enlarged details below. First version: a red glow around the jeans and a red strip where the wall meets the floor (1), and a glow around my legs (2). Both are gone in the final version." srcset="
+/post/hotel-lobby/seams_hu812b4843e16083001af516384f9d3d0c_234795_001729cdd7d4724a8dfffc930c1bd334.webp 400w,
+/post/hotel-lobby/seams_hu812b4843e16083001af516384f9d3d0c_234795_857f6796fef38de7aafb3b7aec93d504.webp 760w,
+/post/hotel-lobby/seams_hu812b4843e16083001af516384f9d3d0c_234795_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/hotel-lobby/seams_hu812b4843e16083001af516384f9d3d0c_234795_001729cdd7d4724a8dfffc930c1bd334.webp"
+width="760"
+height="524"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;figcaption>
+The same moment in both versions, with enlarged details below. First version: a red glow around the jeans and a red strip where the wall meets the floor (1), and a glow around my legs (2). Both are gone in the final version.
+&lt;/figcaption>&lt;/figure>
+&lt;h2 id="2-the-final-version-let-the-model-do-it">2. The Final Version: Let the Model Do It&lt;/h2>
+&lt;p>I threw away layers 2 to 7 and started again with one rule: as little masking as possible. H3 renders the whole picture in one go; no heads or hands are pasted in. This immediately removed the seams, but three problems remained.&lt;/p>
+&lt;h3 id="small-faces">Small Faces&lt;/h3>
+&lt;p>In the wide shots, Kate did not look like Kate: her face was simply too small for the model. The fix is simple: crop a fixed square around us (640x640 pixels), let H3 render it enlarged (1024x1024 pixels), and put it back. As the camera never moves, one square per shot is enough.&lt;/p>
+&lt;figure id="figure-kate-in-a-wide-shot-left-whole-picture-rendered-at-once-right-square-around-us-rendered-enlarged">
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Kate in a wide shot. Left: whole picture rendered at once. Right: square around us rendered enlarged." srcset="
+/post/hotel-lobby/small-face_hu45283a85a6368a9a52fe5790f44fcab5_75635_9bb352adedac3ec9c915a73c090b4f2a.webp 400w,
+/post/hotel-lobby/small-face_hu45283a85a6368a9a52fe5790f44fcab5_75635_da17816fc17cae7a12f106dfb7f724fc.webp 760w,
+/post/hotel-lobby/small-face_hu45283a85a6368a9a52fe5790f44fcab5_75635_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://drsandor.net/post/hotel-lobby/small-face_hu45283a85a6368a9a52fe5790f44fcab5_75635_9bb352adedac3ec9c915a73c090b4f2a.webp"
+width="760"
+height="377"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;figcaption>
+Kate in a wide shot. Left: whole picture rendered at once. Right: square around us rendered enlarged.
+&lt;/figcaption>&lt;/figure>
+&lt;h3 id="likeness-vs-motion">Likeness vs. Motion&lt;/h3>
+&lt;p>Kate&amp;rsquo;s LoRA makes her look like herself, but it also pulls her towards the poses of the training photos. When it was active from the beginning, sizes and poses drifted away from the original. The solution: switch it on late. H3 needs 20 steps to render a clip; the first 4 to 8 steps run without the LoRA and settle the motion, the remaining ones take care of her face.&lt;/p>
+&lt;h3 id="lip-sync">Lip Sync&lt;/h3>
+&lt;p>I had rendered most of the video when I noticed a problem: our mouths were moving, but they were not rapping this song. The reason was embarrassingly simple: I had never given the song to the model 🤦. H3 accepts audio as an input, so I rendered all shots with rapping again, this time with the song and a sentence in the prompt that asks for exact lip sync.&lt;/p>
+&lt;figure>
+&lt;video controls playsinline preload="metadata" width="100%">
+&lt;source src="lips.mp4" type="video/mp4" />
+&lt;/video>
+&lt;figcaption>Left: the original. Middle: rendered without the song, the mouth moves, but does not match the words. Right: rendered with the song. Turn on the sound and compare each mouth with the original!&lt;/figcaption>
+&lt;/figure>
+&lt;p>As a last step, &lt;a href="https://github.com/IceClear/SeedVR2" target="_blank" rel="noopener">SeedVR2&lt;/a> upscaled every shot.&lt;/p>
+&lt;h2 id="3-what-it-cost">3. What it Cost&lt;/h2>
+&lt;p>The video has 36 shots and 3,992 frames; it took about two days from the first test to the final version. In total, I used 207 H100 GPU hours on &lt;a href="http://www.idris.fr/en/docs/jean-zay/jean-zay/jean-zay-hardware#gpu-nvidia-h100-partition-gpu_p6" target="_blank" rel="noopener">Jean-Zay&lt;/a> for less than three minutes of video. Training the LoRAs was only 2.5 hours of that. Most of the rest was avoidable: first the seven layers, then a full round without the song. With what I have learned, I estimate that it would take only about 50 GPU hours next time.&lt;/p>
+&lt;p>It is not perfect. Very fast hands still smear, and in a few shots our gestures are up to 10 frames late. Can you find them?&lt;/p>
+&lt;h2 id="4-lessons-learned">4. Lessons Learned&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>Repairing is a trap.&lt;/strong> Every layer fixed one problem and introduced a new one. Improving the input of the model was better than repairing its output.&lt;/li>
+&lt;li>&lt;strong>Give the model everything you have.&lt;/strong> The song was there all along.&lt;/li>
+&lt;li>&lt;strong>Test with full-length shots.&lt;/strong> Short tests told me nothing about whether Kate would still look like Kate in the full shot.&lt;/li>
+&lt;li>&lt;strong>Watch every render from start to end.&lt;/strong> Good numbers can hide funny failures: in some renders, one of us turned back into the original performer halfway through the shot.&lt;/li>
+&lt;/ul>
+&lt;p>All credit for the performance goes to Quavo and Takeoff. Rest in peace, Takeoff.&lt;/p>
+&lt;p>&lt;em>This is an unofficial homage and a research experiment. It is not affiliated with or endorsed by the artists, their label, or COLORS. All rights to the song and the original video belong to their owners.&lt;/em>&lt;/p></description></item><item><title>Attending ChinaVR 2026</title><link>https://drsandor.net/post/chinavr-2026/</link><pubDate>Mon, 14 Dec 2026 17:45:00 +0000</pubDate><guid>https://drsandor.net/post/chinavr-2026/</guid><description>&lt;p>After my &lt;a href="https://drsandor.net/post/icxr">fantastic experience&lt;/a> at last year&amp;rsquo;s edition, I was delighted to attend again this year. I am very grateful to my hosts for making this whole stay an unforgettable experience. My schedule was very packed:&lt;/p>
 &lt;ul>
 &lt;li>Full-day event at the Guangzhou campus of Hong Kong University of Science and Technology (Host: &lt;a href="https://hai-ning-liang.github.io" target="_blank" rel="noopener">Prof. Hai-Ning Liang&lt;/a>).&lt;/li>
 &lt;li>2 days at &lt;a href="https://icxr.net/2026/" target="_blank" rel="noopener">ICXR&lt;/a>, the rapidly growing international branch of ChinaVR&lt;/li>
